@@ -1,0 +1,91 @@
+*{
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+body{
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+html,body{
+    height:100%;
+}
+
+.encabezado{
+  display: flex;
+  align-items: center;
+  margin: 10px;
+}
+
+.quien-soy{
+  box-sizing: border-box;
+  background-color: rgba(202, 78, 202, 0.47);
+  margin: 2px;
+  border-radius: 20px;
+
+}
+
+h1{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: medium;
+  font-weight: 600;
+  font-style: normal;
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+h2{font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  color:rgb(161, 6, 161);
+}
+
+h3{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  color:rgb(161, 6, 161);
+}
+
+p{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.materias {
+  display: flex;
+  margin: 5px;
+  
+}
+
+.animacion {
+  width: 33.33%;
+  box-sizing: border-box;
+  background-color: rgba(202, 78, 202, 0.47);
+  margin: 5px;
+  border-radius: 20px;
+}
+
+.arte {
+  width: 33.33%;
+  box-sizing: border-box;
+  background-color: rgba(202, 78, 202, 0.47);
+  margin: 5px;
+  border-radius: 20px;
+}
+
+.diseño {
+  width: 33.33%;
+  box-sizing: border-box;
+  background-color: rgba(202, 78, 202, 0.47);
+  margin: 5px;
+  border-radius: 20px;
+}
